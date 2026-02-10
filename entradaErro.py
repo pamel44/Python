@@ -1,6 +1,6 @@
 while True:
     try:
-        idade = int(input("Digite sua idade"))
+        idade = int(input("Digite sua idade: "))
         if idade <=0:
             print("A idade deve ser maior que zero.")
         else:
